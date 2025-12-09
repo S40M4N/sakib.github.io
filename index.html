@@ -1,0 +1,110 @@
+<!DOCTYPE HTML>
+<!--
+	Astral by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Astral by HTML5 UP</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+
+		<!-- Wrapper-->
+			<div id="wrapper">
+
+				<!-- Nav -->
+					<nav id="nav">
+						<a href="#" class="icon solid fa-home"><span>Home</span></a>
+						<a href="#work" class="icon solid fa-folder"><span> Project </span></a>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Me -->
+							<article id="home" class="panel intro">
+								<header>
+									<h1>Feet to Centimeter</h1>
+									<div id="converter-box">
+    <label for="feetInput" style="color: white; font-weight: bold;">Enter Feet (ft):</label>
+    <input type="number" id="feetInput" value="1" min="0" style="width: 100px; padding: 5px; margin-right: 10px;">
+    <button onclick="convertToCM()" style="padding: 10px; cursor: pointer;">Convert!</button>
+    <p id="resultOutput" style="font-size: 1.2em; margin-top: 15px;">Result: 0.00 cm</p>
+</div>
+								</header>
+								<a href="#work" class="jumplink pic">
+									<span class="arrow icon solid fa-chevron-right"><span>See my work</span></span>
+									<img src="images/pic1.jpg" alt="" />
+								</a>
+							</article>
+
+						<!-- Work -->
+							<article id="work" class="panel">
+								<header>
+									<h2>Project Description </h2>
+								</header>
+								<p>
+									My name is Sakib Sadman, and I created this website for my website assignment. For this project, I built a simple unit converter using JavaScript to demonstrate my understanding of basic programming and interactive web features.
+
+I am interested in learning more about web development and improving my technical skills. This project is a starting point for me, and I plan to build more advanced projects in the future as I continue learning.
+								</p>
+								<section>
+									<div class="row">
+										<div class="col-4 col-6-medium col-12-small">
+											<a href="#" class="image fit"><img src="images/imgtui.jpg" alt=""></a>
+										</div>
+										<div class="col-4 col-6-medium col-12-small">
+											<a href="#" class="image fit"><img src="images/rul.jpg" alt=""></a>
+										</div>
+										
+									</div>
+								</section>
+							</article>
+
+					</div>
+
+				<!-- Footer -->
+					<div id="footer">
+						<ul class="copyright">
+							<li>&copy; Student Id : 25224559 | Sadman Sakib </li><li>Design: <a href="https://html5up.net/astral">HTML5 UP</a></li>
+						</ul>
+					</div>
+
+			</div>
+
+		<!-- Scripts -->
+		 <script>
+    window.onload = function() {
+        alert("Welcome Professor to the Feet to Centimeter Converter!"); 
+    };
+</script>
+
+<script>
+    function convertToCM() {
+        let feet = parseFloat(document.getElementById('feetInput').value);
+        const cm_per_foot = 30.48; 
+
+        if (isNaN(feet) || feet < 0) {
+            document.getElementById('resultOutput').innerText = "Please enter a valid, non-negative number!";
+            return;
+        }
+
+        let centimeters = feet * cm_per_foot;
+
+        document.getElementById('resultOutput').innerText = 
+            feet.toFixed(2) + " ft is " + centimeters.toFixed(2) + " cm";
+    }
+</script>
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
+</html>
